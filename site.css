@@ -50,3 +50,13 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0} th,td{bo
 footer{border-top:1px solid var(--line);margin-top:20px}
 footer .in{max-width:860px;margin:0 auto;padding:18px 16px 36px;color:var(--muted);font-size:13.5px;text-align:center}
 footer a{color:var(--muted)}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:6px 0}
+.ghost{display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14.5px var(--sans);cursor:pointer;text-decoration:none}
+.ghost:hover{border-color:var(--gold)}
+.discord{display:inline-block;background:#5865f2;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:12px 22px;border-radius:12px}
+.discord.off{background:var(--surface2);color:var(--muted);pointer-events:none}
+.diff{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:14px 0}
+.diff h3{margin:0 0 6px;color:var(--ember)}
+.diff p{margin:6px 0}
+.diff .refs{font-size:13.5px;color:var(--muted)}
+footer button.ghost{font-size:13px;padding:5px 12px;margin-top:8px}
